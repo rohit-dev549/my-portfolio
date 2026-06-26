@@ -77,12 +77,12 @@ const Contact = () => {
                   <FaLinkedin className="text-purple-500 text-xl" />
 
                   <a
-                    href="https://www.linkedin.com/in/rohitkrsingh-748120276"
+                    href="https://www.linkedin.com/in/rohitfullstack"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:text-purple-500 transition"
                   >
-                    linkedin.com/in/rohitkrsingh-748120276
+                    linkedin.com/in/rohitfullstack
                   </a>
                 </div>
                  {/* Phone Number */}

@@ -9,6 +9,7 @@ import projectImg5 from '../assets/project5.jpeg';
 import projectImg6 from '../assets/project6.jpeg';
 
 
+
 export const assets = {
     profileImg,
 }
